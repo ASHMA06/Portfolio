@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashma Sulthana</title>
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader Wrapper -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- HTML5 Canvas for Interactive Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Floating Background blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <div class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                Ashma<span class="logo-dot"></span>
+            </a>
+            
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="container hero-section reveal">
+        <div class="hero-grid">
+            <div class="hero-info">
+                <span class="hero-tag">Welcome to my portfolio</span>
+                <h1 class="hero-title">Hi, My Name is Ashma Sulthana</h1>
+                <h2 class="hero-subtitle">Aspiring Agentic AI Engineer</h2>
+                <p class="hero-description">I am a curious learner who enjoys building innovative projects, exploring new technologies, and enhancing my technical skills through continuous learning and practical experience.</p>
+                
+                <div class="btn-container">
+                    <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn-secondary">Contact Me <i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="profile-card-wrapper">
+                <div class="profile-glass-card">
+                    <div class="profile-img-container">
+                        <img src="Profile photo.png" alt="Ashma Sulthana Profile Avatar" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="container">
+        <h1 class="section-title">About Me</h1>
+        <div class="glass-card reveal">
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        Hello! I'm Ashma Sulthana, a Computer Science and Engineering student with a passion for web development and artificial intelligence. I enjoy building responsive web applications and continuously improving my skills through hands-on projects and learning. My goal is to become an Agentic AI Engineer and develop intelligent AI solutions that solve real-world problems.
+                    </p>
+                    <p class="about-text">
+                        I am passionate about artificial intelligence and software development. I enjoy exploring Python, AI technologies, and modern development tools while continuously improving my programming and problem-solving skills. Every project I work on helps me build practical experience and brings me one step closer to my goal of becoming an Agentic AI Engineer.
+                    </p>
+                    <p class="about-text">
+                        I am a quick learner who enjoys exploring new technologies and improving my skills through continuous practice. I believe in teamwork, effective communication, and building practical solutions that create a positive impact while contributing to my growth as a software developer.
+                    </p>
+                    
+                    <div class="about-meta">
+                        <div class="meta-item">
+                            <h4>Target Role</h4>
+                            <p style="color: var(--primary);">Agentic AI Engineer</p>
+                        </div>
+                        <div class="meta-item">
+                            <h4>Specialization</h4>
+                            <p style="color: var(--secondary);">Web Dev & AI Intelligence</p>
+                        </div>
+                        <div class="meta-item">
+                            <h4>Education</h4>
+                            <p>Computer Science & Engineering</p>
+                        </div>
+                    </div>
+                    
+                    <div class="btn-container" style="margin-top: 30px;">
+                        <a href="#" class="btn-primary" download><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div id="projects" class="container">
+        <h1 class="section-title">My Works</h1>
+        <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+                <img src="assets/project.jpg" alt="MiniMartPro - Vision-based Healthcare Application" class="project-img">
+            </div>
+            
+            <div class="project-info">
+                <h2 class="project-title">VISION BASED REHABILATION ECOSYSTEM</h2>
+                <p class="project-desc">
+                    A vision-based healthcare application designed to support remote rehabilitation using computer vision technology. The system monitors and analyzes patients' body movements in real time, allowing healthcare professionals to track rehabilitation progress remotely and provide guidance without requiring frequent hospital visits. The project focuses on improving accessibility, accuracy, and convenience for both patients and healthcare providers.
+                </p>
+                
+                <div class="project-tech">
+                    <span class="tech-tag">Python (Mediapipe)</span>
+                    <span class="tech-tag">OpenCV</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">HTML5 & CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Supabase</span>
+                </div>
+                
+                <div style="margin-top: 15px;">
+                    <h4 style="color: var(--text-primary); margin-bottom: 8px; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px;">Key Features</h4>
+                    <ul class="project-features">
+                        <li>Real-time patient movement tracking</li>
+                        <li>Computer vision-based posture analysis</li>
+                        <li>Remote rehabilitation monitoring</li>
+                        <li>Exercise progress tracking</li>
+                        <li>User authentication system</li>
+                        <li>Secure patient data management</li>
+                    </ul>
+                </div>
+                
+                <div class="btn-container" style="margin-top: 20px;">
+                    <a href="#" class="btn-primary"><i class="fa-solid fa-laptop-code"></i> Live Demo</a>
+                    <a href="https://www.linkedin.com/in/devendran-m-926212345/?skipRedirect=true" target="_blank" class="btn-secondary"><i class="fa-brands fa-linkedin-in"></i> Profile / Github</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <div id="skills" class="container">
+        <h1 class="section-title">My Skills</h1>
+        <div class="skills-grid animate-fade-up" style="animation-delay: 0.4s;">
+            <div class="glass-card">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+            <div class="glass-card">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>MongoDB</li>
+                    <li>Supabase</li>
+                </ul>
+            </div>
+            <div class="glass-card">
+                <h3>Tools</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>VS Code</li>
+                    <li>Responsive Design</li>
+                </ul>
+            </div>
+            <div class="glass-card">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                    <li>Problem Solving</li>
+                    <li>Time Management</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="container">
+        <h1 class="section-title">Get In Touch</h1>
+        <div class="contact-grid">
+            <!-- Left Info Panel -->
+            <div class="glass-card contact-info-card reveal">
+                <div class="contact-header">
+                    <h2>Let's Connect and Build Something Amazing</h2>
+                    <p class="about-text">
+                        I am always open to discussing new opportunities, collaborating on exciting projects, and connecting with fellow developers. Whether you have a project idea, a job opportunity, or simply want to say hello, feel free to reach out!
+                    </p>
+                </div>
+                
+                <dl class="contact-dl">
+                    <dt><i class="fa-solid fa-envelope" style="color: var(--primary);"></i> Email</dt>
+                    <dd><a href="mailto:ashmasulthana06@gmail.com">ashmasulthana06@gmail.com</a></dd>
+                    
+                    <dt><i class="fa-solid fa-phone" style="color: var(--secondary);"></i> Phone</dt>
+                    <dd>7845612655</dd>
+                </dl>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ashma-sulthana-767000368/" target="_blank" class="icon-btn" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" target="_blank" class="icon-btn" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Contact Form -->
+            <div class="glass-card reveal reveal-delay-1">
+                <form id="portfolio-contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="form-name">Name</label>
+                        <input type="text" id="form-name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Email</label>
+                        <input type="email" id="form-email" class="form-control" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" class="form-control" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary submit-btn">
+                        <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    
+                    <div id="form-status-alert" class="form-alert"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ashma Sulthana. All Rights Reserved. Built with Glassmorphic Design and Advanced AI Assistance.</p>
+    </footer>
+
+    <i class="fa-brands fa-github"></i>
+                </a>
+                <p style="margin-top: 20px; color: var(--text-muted); font-size: 0.95rem; font-weight: 500; letter-spacing: 1px; text-transform: uppercase;">Check out my GitHub</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Source -->
+    <script src="script.js"></script>
+</body>
+</html>
